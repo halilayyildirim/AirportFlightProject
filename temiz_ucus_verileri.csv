@@ -1,0 +1,101 @@
+Tarih,Havayolu,Ucus_No,Kalkis_Yeri,Planlanan_Saat,Varis_Yeri,Durum,Rotar_Dk
+2025-12-09,Malaysia Airlines,4015,Ninoy Aquino International,2025-12-09T01:00:00+00:00,Francisco Bangoy International,scheduled,0.0
+2025-12-09,ANA,5263,Ninoy Aquino International,2025-12-09T01:00:00+00:00,Francisco Bangoy International,scheduled,0.0
+2025-12-09,China Airlines,8753,Ninoy Aquino International,2025-12-09T01:00:00+00:00,Francisco Bangoy International,scheduled,0.0
+2025-12-09,Toll Aviation,52,Brisbane International,2025-12-09T04:05:00+00:00,Cairns,scheduled,0.0
+2025-12-09,Thai Lion Air,951,Xianyang,2025-12-09T02:05:00+00:00,Don Muang,scheduled,0.0
+2025-12-09,SF Airlines,7507,Xianyang,2025-12-09T02:00:00+00:00,Zhengzhou,scheduled,0.0
+2025-12-09,Scoot,135,Xianyang,2025-12-09T01:35:00+00:00,Singapore Changi,scheduled,0.0
+2025-12-09,China Eastern Airlines,5025,Xianyang,2025-12-09T01:30:00+00:00,Istanbul Airport,scheduled,0.0
+2025-12-09,Cathay Pacific,3250,Zhengzhou,2025-12-09T01:15:00+00:00,Shanghai Pudong International,scheduled,0.0
+2025-12-09,United Airlines,6764,Auckland International,2025-12-09T07:00:00+00:00,Dunedin International,scheduled,0.0
+2025-12-09,Singapore Airlines,4374,Auckland International,2025-12-09T07:00:00+00:00,Dunedin International,scheduled,0.0
+2025-12-09,Qantas,8457,Auckland International,2025-12-09T07:00:00+00:00,Dunedin International,scheduled,0.0
+2025-12-09,Etihad Airways,4594,Auckland International,2025-12-09T07:00:00+00:00,Dunedin International,scheduled,0.0
+2025-12-09,EVA Air,3293,Auckland International,2025-12-09T07:00:00+00:00,Dunedin International,scheduled,0.0
+2025-12-09,China Postal Airlines,9027,Dalian,2025-12-09T02:00:00+00:00,Weifang,scheduled,0.0
+2025-12-09,China Eastern Airlines,2072,Suvarnabhumi International,2025-12-09T01:05:00+00:00,Beijing Daxing International Airport,scheduled,0.0
+2025-12-09,Hainan Airlines,7996,Suvarnabhumi International,2025-12-09T01:05:00+00:00,Beijing Capital International,scheduled,0.0
+2025-12-09,Emirates,385,Suvarnabhumi International,2025-12-09T01:05:00+00:00,Dubai,scheduled,0.0
+2025-12-09,K-Mile Air,804,Suvarnabhumi International,2025-12-09T01:00:00+00:00,Singapore Changi,scheduled,0.0
+2025-12-09,North-Western Cargo,9622,Suvarnabhumi International,2025-12-09T01:00:00+00:00,Shuangliu,scheduled,0.0
+2025-12-09,Thai Airways International,648,Suvarnabhumi International,2025-12-09T01:00:00+00:00,Fukuoka,scheduled,0.0
+2025-12-09,Central Airlines,8868,Suvarnabhumi International,2025-12-09T00:55:00+00:00,Yantai,scheduled,0.0
+2025-12-09,Korean Air,654,Suvarnabhumi International,2025-12-09T00:55:00+00:00,Seoul (Incheon),scheduled,0.0
+2025-12-09,Thai Vietjet Air,810,Suvarnabhumi International,2025-12-09T00:50:00+00:00,Fukuoka,scheduled,0.0
+2025-12-09,Thai Airways International,924,Suvarnabhumi International,2025-12-09T00:50:00+00:00,Franz Josef Strauss,scheduled,0.0
+2025-12-09,Jin Air,22,Suvarnabhumi International,2025-12-09T00:50:00+00:00,Gimhae,scheduled,0.0
+2025-12-09,Thai Airways International,970,Suvarnabhumi International,2025-12-09T00:35:00+00:00,Zurich,scheduled,0.0
+2025-12-09,Thai Airways International,940,Suvarnabhumi International,2025-12-09T00:35:00+00:00,Milano Malpensa,scheduled,0.0
+2025-12-09,Thai Airways International,934,Suvarnabhumi International,2025-12-09T00:30:00+00:00,Brussels Airport,scheduled,0.0
+2025-12-09,China Postal Airlines,264,Suvarnabhumi International,2025-12-09T00:30:00+00:00,Zhengzhou,scheduled,0.0
+2025-12-09,EVA Air,6004,Suvarnabhumi International,2025-12-09T00:25:00+00:00,Taiwan Taoyuan International (Chiang Kai Shek International),scheduled,0.0
+2025-12-09,Air China LTD,1086,Suvarnabhumi International,2025-12-09T00:10:00+00:00,Shanghai Pudong International,scheduled,0.0
+2025-12-09,Air Japan,2,Suvarnabhumi International,2025-12-09T00:10:00+00:00,Narita International Airport,scheduled,0.0
+2025-12-09,Aircalin,500,Suvarnabhumi International,2025-12-09T00:10:00+00:00,Charles De Gaulle,scheduled,0.0
+2025-12-09,Texel Air,12,Melbourne - Tullamarine Airport,2025-12-09T04:15:00+00:00,Perth International,scheduled,0.0
+2025-12-09,empty,Belirsiz,Adelaide International Airport,2025-12-09T00:15:00+00:00,Broken Hill,scheduled,0.0
+2025-12-09,Air New Zealand,5829,Hamilton,2025-12-09T07:00:00+00:00,Wellington International,scheduled,0.0
+2025-12-09,Air Horizont,3801,Tianjin Binhai International,2025-12-09T02:05:00+00:00,Beijing Capital International,scheduled,0.0
+2025-12-09,TransNusa,5888,Ngurah Rai International,2025-12-09T01:30:00+00:00,Samratulangi,scheduled,0.0
+2025-12-09,Korean Air,434,Ngurah Rai International,2025-12-09T01:20:00+00:00,Seoul (Incheon),scheduled,0.0
+2025-12-09,Garuda Indonesia,9964,Ngurah Rai International,2025-12-09T01:20:00+00:00,Seoul (Incheon),scheduled,0.0
+2025-12-09,Delta Air Lines,7873,Ngurah Rai International,2025-12-09T01:20:00+00:00,Seoul (Incheon),scheduled,0.0
+2025-12-09,Air France,5390,Ngurah Rai International,2025-12-09T01:20:00+00:00,Seoul (Incheon),scheduled,0.0
+2025-12-09,Philippine Airlines,538,Ngurah Rai International,2025-12-09T01:10:00+00:00,Ninoy Aquino International,scheduled,0.0
+2025-12-09,Garuda Indonesia,9139,Ngurah Rai International,2025-12-09T01:10:00+00:00,Ninoy Aquino International,scheduled,0.0
+2025-12-09,AirAsia,548,Ngurah Rai International,2025-12-09T01:00:00+00:00,Perth International,scheduled,0.0
+2025-12-09,Vietnam Airlines,334,Noibai International,2025-12-09T01:05:00+00:00,Kansai International,scheduled,0.0
+2025-12-09,Hong Kong Air Cargo,328,Noibai International,2025-12-09T01:00:00+00:00,Hong Kong International,scheduled,0.0
+2025-12-09,Vietnam Airlines,73,Noibai International,2025-12-09T01:00:00+00:00,Milano Malpensa,scheduled,0.0
+2025-12-09,VietJet Air,982,Noibai International,2025-12-09T01:00:00+00:00,Gimhae,scheduled,0.0
+2025-12-09,VietJet Air,932,Noibai International,2025-12-09T00:55:00+00:00,Narita International Airport,scheduled,0.0
+2025-12-09,Air Incheon,512,Noibai International,2025-12-09T00:35:00+00:00,Seoul (Incheon),scheduled,0.0
+2025-12-09,China Cargo,278,Noibai International,2025-12-09T00:30:00+00:00,Shanghai Pudong International,scheduled,0.0
+2025-12-09,Vietnam Airlines,428,Noibai International,2025-12-09T00:30:00+00:00,Gimhae,scheduled,0.0
+2025-12-09,ANA,898,Noibai International,2025-12-09T00:25:00+00:00,Narita International Airport,scheduled,0.0
+2025-12-09,Emirates,395,Noibai International,2025-12-09T00:25:00+00:00,Dubai,scheduled,0.0
+2025-12-09,Vietnam Airlines,647,Noibai International,2025-12-09T00:20:00+00:00,Ninoy Aquino International,scheduled,0.0
+2025-12-09,Vietnam Airlines,348,Noibai International,2025-12-09T00:20:00+00:00,Chu-Bu Centrair International (Central Japan International),scheduled,0.0
+2025-12-09,Vietnam Airlines,310,Noibai International,2025-12-09T00:20:00+00:00,Narita International Airport,scheduled,0.0
+2025-12-09,Jin Air,918,Guam International,2025-12-09T03:30:00+00:00,Seoul (Incheon),scheduled,0.0
+2025-12-09,Air Busan,613,Guam International,2025-12-09T03:30:00+00:00,Gimhae,scheduled,0.0
+2025-12-09,Asiana Airlines,9253,Guam International,2025-12-09T03:30:00+00:00,Gimhae,scheduled,0.0
+2025-12-09,Jin Air,924,Guam International,2025-12-09T03:20:00+00:00,Gimhae,scheduled,10.0
+2025-12-09,Korean Air,2260,Guam International,2025-12-09T03:15:00+00:00,Gimhae,scheduled,10.0
+2025-12-09,Hong Kong Express,517,Ninoy Aquino International,2025-12-09T02:05:00+00:00,Hong Kong International,scheduled,0.0
+2025-12-09,China Eastern Airlines,212,Ninoy Aquino International,2025-12-09T02:05:00+00:00,Shanghai Pudong International,scheduled,0.0
+2025-12-09,YTO Cargo Airlines,9080,Ninoy Aquino International,2025-12-09T01:55:00+00:00,Hangzhou,scheduled,0.0
+2025-12-09,Philippines AirAsia,775,Ninoy Aquino International,2025-12-09T01:15:00+00:00,Mactan-Cebu International,scheduled,0.0
+2025-12-09,AirAsia,585,Ninoy Aquino International,2025-12-09T01:10:00+00:00,Kuala Lumpur International Airport (klia),scheduled,0.0
+2025-12-09,Philippine Airlines,400,Ninoy Aquino International,2025-12-09T01:10:00+00:00,Seoul (Incheon),scheduled,0.0
+2025-12-09,Etihad Airways,415,Phuket International,2025-12-09T00:25:00+00:00,Abu Dhabi International,scheduled,0.0
+2025-12-09,Philippine Airlines,2808,Francisco Bangoy International,2025-12-09T02:05:00+00:00,Ninoy Aquino International,scheduled,0.0
+2025-12-09,Singapore Airlines,5124,Francisco Bangoy International,2025-12-09T02:05:00+00:00,Ninoy Aquino International,scheduled,0.0
+2025-12-09,Malaysia Airlines,5526,Francisco Bangoy International,2025-12-09T02:05:00+00:00,Ninoy Aquino International,scheduled,0.0
+2025-12-09,China Airlines,8914,Francisco Bangoy International,2025-12-09T02:05:00+00:00,Ninoy Aquino International,scheduled,0.0
+2025-12-09,Cebu Pacific Air,968,Francisco Bangoy International,2025-12-09T02:05:00+00:00,Ninoy Aquino International,scheduled,0.0
+2025-12-09,Cebu Pacific Air,954,Francisco Bangoy International,2025-12-09T01:10:00+00:00,Ninoy Aquino International,scheduled,0.0
+2025-12-09,Aurora,4697,Beijing Daxing International Airport,2025-12-09T01:45:00+00:00,Yuzhno-Sakhalinsk,scheduled,0.0
+2025-12-09,Qatar Airways,893,Beijing Daxing International Airport,2025-12-09T01:25:00+00:00,Doha International,scheduled,0.0
+2025-12-09,VietJet Air,7713,Beijing Daxing International Airport,2025-12-09T01:20:00+00:00,Noibai International,scheduled,0.0
+2025-12-09,Thai Vietjet Air,3719,Beijing Daxing International Airport,2025-12-09T01:15:00+00:00,Suvarnabhumi International,scheduled,0.0
+2025-12-09,Ethiopian Airlines,3791,Hong Kong International,2025-12-09T02:00:00+00:00,Liege Airport,scheduled,0.0
+2025-12-09,Hong Kong Express,854,Hong Kong International,2025-12-09T02:00:00+00:00,Narita International Airport,scheduled,0.0
+2025-12-09,Scoot,973,Hong Kong International,2025-12-09T02:00:00+00:00,Singapore Changi,scheduled,0.0
+2025-12-09,Singapore Airlines,8683,Hong Kong International,2025-12-09T02:00:00+00:00,Singapore Changi,scheduled,0.0
+2025-12-09,Hong Kong Airlines,606,Hong Kong International,2025-12-09T02:00:00+00:00,Narita International Airport,scheduled,0.0
+2025-12-09,Compass Air Cargo,117,Hong Kong International,2025-12-09T02:00:00+00:00,Sharjah,scheduled,0.0
+2025-12-09,Hong Kong Airlines,707,Hong Kong International,2025-12-09T01:55:00+00:00,Ngurah Rai International,scheduled,0.0
+2025-12-09,Cathay Pacific,566,Hong Kong International,2025-12-09T01:50:00+00:00,Kansai International,scheduled,0.0
+2025-12-09,Peach Aviation,68,Hong Kong International,2025-12-09T01:45:00+00:00,Kansai International,scheduled,0.0
+2025-12-09,Cathay Pacific,659,Hong Kong International,2025-12-09T01:40:00+00:00,Singapore Changi,scheduled,0.0
+2025-12-09,Greater Bay Airlines,233,Hong Kong International,2025-12-09T01:35:00+00:00,Ninoy Aquino International,scheduled,0.0
+2025-12-09,Cathay Pacific,524,Hong Kong International,2025-12-09T01:25:00+00:00,Narita International Airport,scheduled,0.0
+2025-12-09,Cathay Pacific,950,Hong Kong International,2025-12-09T01:15:00+00:00,Guangzhou Baiyun International,scheduled,0.0
+2025-12-09,Cathay Pacific,301,Hong Kong International,2025-12-09T01:10:00+00:00,Franz Josef Strauss,scheduled,0.0
+2025-12-09,Cargolux,7337,Hong Kong International,2025-12-09T01:10:00+00:00,Findel,scheduled,0.0
+2025-12-09,Air New Zealand,5680,Dunedin International,2025-12-09T06:35:00+00:00,Wellington International,scheduled,0.0
+2025-12-09,Qantas,8571,Dunedin International,2025-12-09T06:35:00+00:00,Wellington International,scheduled,0.0
+2025-12-09,Etihad Airways,4620,Dunedin International,2025-12-09T06:35:00+00:00,Wellington International,scheduled,0.0
+2025-12-09,Tianjin Air Cargo,3801,Tianjin Binhai International,2025-12-09T02:05:00+00:00,Beijing Capital International,scheduled,0.0

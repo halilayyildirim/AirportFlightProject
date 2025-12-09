@@ -1,0 +1,10 @@
+
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+logs/
+plugins/
+pgdata/
+.DS_Store
