@@ -4,7 +4,6 @@ x-airflow-common: &airflow-common
   image: apache/airflow:2.7.1
   environment:
     - AIRFLOW__CORE__EXECUTOR=LocalExecutor
-    # DÜZELTME 1: Şifre kısmını 'airflow' yerine '1234' yaptık
     - AIRFLOW__CORE__SQL_ALCHEMY_CONN=postgresql+psycopg2://airflow:1234@postgres:5432/airflow
     - AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION=true
     - AIRFLOW__CORE__LOAD_EXAMPLES=false
